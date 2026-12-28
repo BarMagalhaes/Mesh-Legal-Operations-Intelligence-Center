@@ -45,3 +45,14 @@ https://barmagalhaes.github.io/Mesh-Legal-Operations-Intelligence-Center/
 
 ## License
 Demonstration code; no third-party runtime dependencies.
+
+
+## Additional capability modules (v0.2)
+
+The application now includes three additional navigation modules:
+- **Contract intelligence:** synthetic CLM pipeline, review stages, cycle-time and renewal signals, clause deviation monitoring.
+- **Spend intelligence:** synthetic e-billing line-item exceptions, billing review queue, vendor scorecard model and potential savings estimates.
+- **Transformation intelligence:** technology implementation portfolio, UAT, AI governance, training and knowledge adoption.
+
+### Additional source data
+The private Google Sheets source workbook in the Google Drive Databricks folder now includes ten additional tabs: `contracts`, `contract_events`, `clause_deviations`, `e_billing_line_items`, `vendor_scorecards`, `technology_projects`, `uat_test_cases`, `ai_governance`, `training_adoption`, and `knowledge_articles`. These tables contain synthetic demonstration records only. The public site currently presents illustrative module summaries; a secure live ingestion service has not yet been connected. Do not publish private source rows or credentials.
